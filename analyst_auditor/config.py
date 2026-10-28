@@ -82,6 +82,13 @@ class Settings(BaseSettings):
         validation_alias=AliasChoices("DEFAULT_MODEL", "OPENROUTER_MODEL"),
     )
 
+    llm_timeout_seconds: float = Field(default=60.0, gt=0)
+    llm_max_attempts: int = Field(default=3, ge=1)
+    # Used only when OpenRouter's response doesn't include the billed cost.
+    # Same env names as v1.
+    input_usd_per_million: float = Field(default=0.30, ge=0)
+    output_usd_per_million: float = Field(default=2.50, ge=0)
+
     tool_mode: ToolMode = "live"
     # None means "today". Evals pin a date so "last two years" replays the same.
     as_of_date: date | None = None
