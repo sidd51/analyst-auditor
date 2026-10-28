@@ -11,7 +11,8 @@ from pydantic import BaseModel, Field, SecretStr, ValidationError, field_validat
 
 from src.period import DEFAULT_AS_OF_DATE, parse_as_of_date
 
-ROOT = Path(__file__).resolve().parents[1]
+# Moved under legacy/ for v2; repo root (.env, data/, logs/) is two levels up.
+ROOT = Path(__file__).resolve().parents[2]
 
 
 class Settings(BaseModel):
