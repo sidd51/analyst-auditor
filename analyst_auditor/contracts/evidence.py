@@ -3,23 +3,50 @@
 from __future__ import annotations
 
 from datetime import datetime
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import Field, model_validator
+from pydantic import Field, StringConstraints, ValidationInfo, model_validator
 
-from analyst_auditor.contracts.common import Contract, FieldKey, LLMOutput, NonEmpty, WebUrl
+from analyst_auditor.contracts.common import Contract, LLMOutput, NonEmpty, WebUrl
+
+
+TargetId = Annotated[str, StringConstraints(pattern=r"^[FR][0-9]{1,2}$")]
 
 
 class PlannedQuery(LLMOutput):
-    query: NonEmpty
-    targets: list[FieldKey] = Field(min_length=1)
+    query: NonEmpty = Field(description="A web search string, not a question to a person.")
+    targets: list[TargetId] = Field(min_length=1, description="Ids of the fields this query aims to fill.")
     reason: NonEmpty
 
 
 class PlanDraft(LLMOutput):
-    """Raw planner output. Python caps it at budgets.max_planner_queries."""
+    """Raw planner output.
+
+    Validated against the spec it was planned for, passed as Pydantic
+    validation context {"target_ids": set[str], "max_queries": int}: targets
+    must exist, every target must be covered, and the query count is capped.
+    A violation goes back to the model through the repair retry.
+    """
 
     queries: list[PlannedQuery] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def check_against_spec(self, info: ValidationInfo) -> PlanDraft:
+        context = info.context or {}
+        if "target_ids" in context:
+            ids = set(context["target_ids"])
+            used = {t for q in self.queries for t in q.targets}
+            if unknown := used - ids:
+                raise ValueError(f"unknown target ids {sorted(unknown)}; use only {sorted(ids)}")
+            if missing := ids - used:
+                raise ValueError(f"no query targets {sorted(missing)}; every field needs a query")
+        unique = {" ".join(q.query.lower().split()) for q in self.queries}
+        if "max_queries" in context and len(unique) > context["max_queries"]:
+            raise ValueError(
+                f"{len(unique)} distinct queries; use at most {context['max_queries']} "
+                "(one query may target several fields)"
+            )
+        return self
 
 
 class SearchHit(Contract):

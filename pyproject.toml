@@ -33,8 +33,9 @@ analyst-auditor = "analyst_auditor.interfaces.cli:main"
 include = ["analyst_auditor*"]
 
 [tool.setuptools.package-data]
-analyst_auditor = ["tools/*.json"]
+analyst_auditor = ["tools/*.json", "prompts/*.md"]
 
 [tool.pytest.ini_options]
 # v1 tests live in legacy/tests and run from there (cd legacy && pytest).
 testpaths = ["tests"]
+pythonpath = ["."]

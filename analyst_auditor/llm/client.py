@@ -15,7 +15,7 @@ import re
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Any, Generic, Literal, TypeVar
+from typing import Any, Generic, Literal, Protocol, TypeVar
 
 import httpx
 import openai
@@ -69,6 +69,16 @@ class LLMResult(Generic[T]):
     generation_id: str = ""
 
 
+class StructuredLLM(Protocol):
+    """What stages depend on. LLMClient implements it; tests pass a fake."""
+
+    def structured(
+        self, *, name: str, system: str, user: str, schema: type[T],
+        model: str | None = None, max_tokens: int | None = None,
+        context: dict[str, Any] | None = None,
+    ) -> LLMResult[T]: ...
+
+
 def strict_schema(schema: type[LLMOutput]) -> dict[str, Any]:
     """JSON schema in the form strict mode requires: every property listed as
     required (optional ones become nullable) and additionalProperties false."""
@@ -109,8 +119,14 @@ class LLMClient:
         schema: type[T],
         model: str | None = None,
         max_tokens: int | None = None,
+        context: dict[str, Any] | None = None,
     ) -> LLMResult[T]:
-        """One logical call. `name` is the role (specify, analyst, auditor...)."""
+        """One logical call. `name` is the role (specify, analyst, auditor...).
+
+        `context` goes to Pydantic validation, so a schema's validators can
+        check the output against run facts (e.g. the planner's allowed target
+        ids). Those errors get the same repair retry as type errors.
+        """
         model = model or self.settings.default_model
         max_tokens = max_tokens or self.settings.budgets.max_model_output_tokens
         messages: list[dict[str, str]] = [
@@ -169,7 +185,7 @@ class LLMClient:
                 # Asking again with the same cap would truncate again.
                 raise StructuredOutputError(f"{name}: output hit max_tokens={max_tokens}")
             try:
-                value = schema.model_validate_json(_strip_code_fence(content))
+                value = schema.model_validate_json(_strip_code_fence(content), context=context)
             except ValidationError as exc:
                 if repairs >= MAX_REPAIRS:
                     raise StructuredOutputError(f"{name}: invalid output after repair: {exc}") from exc

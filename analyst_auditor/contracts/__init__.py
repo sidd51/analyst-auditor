@@ -30,9 +30,12 @@ from analyst_auditor.contracts.evidence import (
 from analyst_auditor.contracts.run import RunState
 from analyst_auditor.contracts.spec import (
     EntityRef,
+    Listing,
     PagePolicy,
+    Period,
     QuestionSpec,
     RequiredField,
+    RowField,
     Selection,
     SpecDraft,
 )
@@ -40,9 +43,9 @@ from analyst_auditor.contracts.spec import (
 __all__ = [
     "AnalystDraft", "AnswerLine", "AuditDraft", "AuditItemDraft", "AuditReport",
     "Claim", "ClaimAudit", "Contract", "DisputedLine", "DraftClaim",
-    "DraftUnanswered", "DroppedDraft", "EntityRef", "FetchResult", "FinalAnswer", "LLMOutput",
-    "MissingLine", "PagePolicy", "Passage", "PlanDraft", "PlannedQuery",
-    "QuestionSpec", "QuoteLockResult", "QuoteSpan", "RequiredField", "Retrieval",
+    "DraftUnanswered", "DroppedDraft", "EntityRef", "FetchResult", "FinalAnswer", "Listing", "LLMOutput",
+    "MissingLine", "PagePolicy", "Period", "Passage", "PlanDraft", "PlannedQuery",
+    "QuestionSpec", "QuoteLockResult", "QuoteSpan", "RequiredField", "Retrieval", "RowField",
     "RunState", "SearchHit", "SearchResponse", "Selection", "SkippedUrl", "Source", "SpecDraft",
     "Verdict",
 ]

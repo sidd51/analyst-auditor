@@ -14,7 +14,7 @@
       "native_finish_reason": "STOP",
       "message": {
         "role": "assistant",
-        "content": "{\"entities\": [{\"canonical_name\": \"World Health Organization\", \"surface_form\": \"WHO\"}], \"required_fields\": [{\"entity\": \"World Health Organization\", \"field_key\": \"director_general\", \"description\": \"The current director-general of the WHO.\"}, {\"entity\": \"World Health Organization\", \"field_key\": \"director_general_start_date\", \"description\": \"The date the current director-general of the WHO took office.\"}], \"question_type\": \"lookup\", \"intent\": \"fresh_research\", \"citation_required\": true, \"selection\": null, \"time_period\": \"current\", \"required_count\": null}",
+        "content": "{\"entities\": [{\"canonical_name\": \"World Health Organization\", \"surface_form\": \"WHO\"}], \"required_fields\": [{\"entity\": \"World Health Organization\", \"field_key\": \"director_general\", \"description\": \"The current director-general of the WHO.\"}, {\"entity\": \"World Health Organization\", \"field_key\": \"director_general_start_date\", \"description\": \"The date the current director-general of the WHO took office.\"}], \"question_type\": \"lookup\", \"intent\": \"fresh_research\", \"citation_required\": false, \"selection\": null, \"listing\": null, \"period\": null}",
         "refusal": null,
         "reasoning": null
       }
