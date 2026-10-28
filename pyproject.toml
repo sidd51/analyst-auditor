@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "analyst-auditor"
+version = "2.0.0.dev0"
+description = "Evidence-gated web research agent: Analyst + independent Auditor + deterministic gate."
+requires-python = ">=3.11"
+# Dependencies are added in the phase that first needs them (openai in P2,
+# search/fetch libraries in P3, ...), so each one has a reason in git history.
+dependencies = [
+    "pydantic>=2.9",
+    "pydantic-settings>=2.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+analyst-auditor = "analyst_auditor.interfaces.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["analyst_auditor*"]
+
+[tool.pytest.ini_options]
+# v1 tests live in legacy/tests and run from there (cd legacy && pytest).
+testpaths = ["tests"]
