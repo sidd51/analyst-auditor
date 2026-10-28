@@ -1,0 +1,22 @@
+{
+  "_comment": "Generic categories of pages that never hold citable evidence. Registrable domains; subdomains match too. No eval-specific sites (ADR-005).",
+  "skip_domains": {
+    "login_wall": [
+      "facebook.com",
+      "instagram.com",
+      "linkedin.com",
+      "twitter.com",
+      "x.com",
+      "youtube.com",
+      "youtu.be",
+      "tiktok.com",
+      "threads.net"
+    ],
+    "people_data_broker": [
+      "leadiq.com",
+      "zoominfo.com",
+      "rocketreach.co",
+      "crunchbase.com"
+    ]
+  }
+}

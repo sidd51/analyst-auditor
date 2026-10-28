@@ -1,0 +1,162 @@
+{
+ "pages": {
+  "https://blogs.worldbank.org/en/team/t/tedros-adhanom-ghebreyesus": {
+   "content_type": "text/html;charset=utf-8",
+   "error": "",
+   "fetched_at": "2026-10-28T13:11:07.691049+00:00",
+   "final_url": "https://blogs.worldbank.org/en/team/t/tedros-adhanom-ghebreyesus",
+   "sha256": "04bcf6b4357cb98de3192b793d71e194d9f5e97f988dfe3a0f2cbba092c02391",
+   "status_code": 200,
+   "url": "https://blogs.worldbank.org/en/team/t/tedros-adhanom-ghebreyesus"
+  },
+  "https://en.wikipedia.org/wiki/Director-General_of_the_World_Health_Organization": {
+   "content_type": "text/html; charset=utf-8",
+   "error": "",
+   "fetched_at": "2026-10-28T13:11:07.808735+00:00",
+   "final_url": "https://en.wikipedia.org/wiki/Director-General_of_the_World_Health_Organization",
+   "sha256": "db08c7a09e448957436fd11167b03e6ecb83fff4b07d9f46b949b2e7a47899a1",
+   "status_code": 200,
+   "url": "https://en.wikipedia.org/wiki/Director-General_of_the_World_Health_Organization"
+  },
+  "https://en.wikipedia.org/wiki/Tedros_Adhanom_Ghebreyesus": {
+   "content_type": "text/html; charset=utf-8",
+   "error": "",
+   "fetched_at": "2026-10-28T13:11:07.806200+00:00",
+   "final_url": "https://en.wikipedia.org/wiki/Tedros_Adhanom_Ghebreyesus",
+   "sha256": "1c1246f34c14289277ab6565b9acab319923465a37a49e4e03464b015081aa7d",
+   "status_code": 200,
+   "url": "https://en.wikipedia.org/wiki/Tedros_Adhanom_Ghebreyesus"
+  },
+  "https://www.who.int/about/governance/election-of-the-who-director-general": {
+   "content_type": "text/html; charset=utf-8",
+   "error": "",
+   "fetched_at": "2026-10-28T13:11:07.647687+00:00",
+   "final_url": "https://www.who.int/about/governance/election-of-the-who-director-general",
+   "sha256": "3ec136542d1e880e31468cec500ef2c243a255ca2afbd44ea939179526d7a494",
+   "status_code": 200,
+   "url": "https://www.who.int/about/governance/election-of-the-who-director-general"
+  },
+  "https://www.who.int/director-general/tedros-adhanom-ghebreyesus": {
+   "content_type": "text/html; charset=utf-8",
+   "error": "",
+   "fetched_at": "2026-10-28T13:11:07.650238+00:00",
+   "final_url": "https://www.who.int/director-general/tedros-adhanom-ghebreyesus",
+   "sha256": "05825ad553dbc3b7a37c2a6ef4f552256bf703b7ccb2c9aca1edeca1863212f1",
+   "status_code": 200,
+   "url": "https://www.who.int/director-general/tedros-adhanom-ghebreyesus"
+  },
+  "https://www.who.int/news/item/01-07-2017-dr-tedros-takes-office-as-who-director-general": {
+   "content_type": "text/html; charset=utf-8",
+   "error": "",
+   "fetched_at": "2026-10-28T13:11:05.176403+00:00",
+   "final_url": "https://www.who.int/news/item/01-07-2017-dr-tedros-takes-office-as-who-director-general",
+   "sha256": "fa2b2fe5a90057b68eefd00604e5679efa52e860d41afefa8867f8712d6fec02",
+   "status_code": 200,
+   "url": "https://www.who.int/news/item/01-07-2017-dr-tedros-takes-office-as-who-director-general"
+  },
+  "https://www.worldhealthsummit.org/speaker/tedros-adhanom-ghebreyesus": {
+   "content_type": "text/html; charset=utf-8",
+   "error": "",
+   "fetched_at": "2026-10-28T13:11:06.293522+00:00",
+   "final_url": "https://www.worldhealthsummit.org/speaker/tedros-adhanom-ghebreyesus",
+   "sha256": "0ea764b8e46321d5655943b5c760c76460d3be684460586bfc2772bb20c74f63",
+   "status_code": 200,
+   "url": "https://www.worldhealthsummit.org/speaker/tedros-adhanom-ghebreyesus"
+  }
+ },
+ "question_id": "smoke-who",
+ "searches": {
+  "who director-general took office date": {
+   "errors": [],
+   "fallback_used": false,
+   "hits": [
+    {
+     "provider": "tavily",
+     "query": "WHO Director-General took office date",
+     "snippet": "After taking office as WHO Director-General on 1 July 2017, Dr Tedros initiated the most significant transformation in the Organization’s history, which has generated a wide range of achievements.\n\ndr-tedros-nigeria\ndr-tedros-visit-2\nWHO_Dr Tedros_Rwanda_11JAN2018_0761\n\n### New strategy [...] ### Profile\n\nDr Tedros Adhanom Ghebreyesus was elected WHO Director-General for a five-year term by WHO Member States at the Seventieth World Health Assembly in May 2017. In doing so, he was the first WHO Director-General elected from among multiple candidates by\nthe World Health Assembly, and was the first person from the WHO African Region to head the world’s leading public health agency.",
+     "title": "WHO Director-General - Biography",
+     "url": "https://www.who.int/director-general/tedros-adhanom-ghebreyesus"
+    },
+    {
+     "provider": "tavily",
+     "query": "WHO Director-General took office date",
+     "snippet": "Tedros was elected as Director-General of the World Health Organization by the World Health Assembly on 23 May 2017, becoming the first director-general who is not a medical doctor, with an overwhelming 133 votes out of 185. He became the first African to lead the WHO, as well as the first Director-General elected in a vote open to all Member States. He took office for a five-year term on 1 July 2017. [...] 4. ↑ Branswell, Helen (23 May 2017). \"Tedros Adhanom Ghebreyesus elected new head of WHO\". STAT. Archived from the original on 14 July 2019. Retrieved 7 July 2017.\n5. 1 2 3 \"Dr Tedros takes office as WHO Director-General\". World Health Organization. 1 July 2017. Archived from the original on 4 May 2020. Retrieved 7 April 2020. [...] | ቴዎድሮስ አድሓኖም ገብረኢየሱስ |\n| Tedros in 2024 |\n| 8th Director-General of the World Health Organization |\n| Incumbent |\n| Assumed office  1 July 2017 |\n| Deputy | Zsuzsanna Jakab Michael Ryan \"Michael J. Ryan (doctor)\") |\n| Preceded by | Margaret Chan |\n| Minister of Foreign Affairs \"Ministry of Foreign Affairs (Ethiopia)\") |\n| In office 29 November 2012 – 1 November 2016 |\n| Prime Minister | Hailemariam Desalegn |\n| Preceded by | Berhane Gebre-Christos (acting) |",
+     "title": "Tedros Adhanom Ghebreyesus - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tedros_Adhanom_Ghebreyesus"
+    },
+    {
+     "provider": "tavily",
+     "query": "WHO Director-General took office date",
+     "snippet": "Immediately after taking office on 1 July 2017 Dr Tedros outlined five key priorities for the Organization: universal health coverage; health emergencies; women’s, children’s and adolescents’ health; health impacts of climate and environmental change; and a transformed WHO. [...] Skip to Main Navigation\n\nWorld Bank Blogs Logo\n\nTedros Adhanom Ghebreyesus\n\n# Tedros Adhanom Ghebreyesus\n\nDirector-General, World Health Organization (WHO)\n\n Twitter\n\nThis page in:\n\n English\n Français\n العربية\n\n English\n Français\n العربية\n\nDr Tedros Adhanom Ghebreyesus was elected as WHO Director-General for a five-year term by WHO Member States at the Seventieth World Health Assembly in May 2017.",
+     "title": "Tedros Adhanom Ghebreyesus | Director-General, World Health Organization (WHO)",
+     "url": "https://blogs.worldbank.org/en/team/t/tedros-adhanom-ghebreyesus"
+    },
+    {
+     "provider": "tavily",
+     "query": "WHO Director-General took office date",
+     "snippet": "Dr Tedros was elected on 23 May 2017, by vote of Member States at the Seventieth World Health Assembly. It was the first time that WHO Member States at the World Health Assembly selected a Director-General from among multiple candidates. In previous elections a single nominee was forwarded by the WHO Executive Board to the World Health Assembly for consideration. [...] World Health Organization\nWorld Health Organization\nAfrica\nAmericas\nSouth-East Asia\nEurope\nEastern Mediterranean\nWestern Pacific\nHome\n\n# Dr Tedros takes office as WHO Director-General\n\nToday, Dr Tedros Adhanom Ghebreyesus takes office as Director-General of the World Health Organization, succeeding Dr Margaret Chan, who has held office since 1 January 2007. [...] Prior to his election as WHO Director-General, Dr Tedros served from 2012–2016 as Minister of Foreign Affairs, Ethiopia. In this role he led the effort to negotiate the Addis Ababa Action Agenda, in which 193 countries committed to the financing necessary to achieve the Sustainable Development Goals.",
+     "title": "Dr Tedros takes office as WHO Director-General",
+     "url": "https://www.who.int/news/item/01-07-2017-dr-tedros-takes-office-as-who-director-general"
+    },
+    {
+     "provider": "tavily",
+     "query": "WHO Director-General took office date",
+     "snippet": "Action Agenda, in which 193 countries committed to the financing necessary to achieve the Sustainable Development Goals. Prior to his election as Director-General of WHO, Dr Tedros held many leadership positions in global health, including as Chair of the Global Fund to Fight AIDS, Tuberculosis, and Malaria, Chair of the Roll Back Malaria Partnership, and Co-chair of the Partnership for Maternal, Newborn and Child Health Board. After taking office as WHO Director-General on 1 July 2017, Dr [...] Dr Tedros Adhanom Ghebreyesus was elected WHO Director-General for a five-year term by WHO Member States at the Seventieth World Health Assembly in May 2017. In doing so, he was the first WHO Director-General elected from among multiple candidates by the World Health Assembly, and was the first person from the WHO African Region to head the world’s leading public health agency. Born in the Eritrean city of Asmara, Dr Tedros graduated from the University of Asmara with a Bachelor of Biology,",
+     "title": "Dr. Tedros Adhanom Ghebreyesus — World Health Summit",
+     "url": "https://www.worldhealthsummit.org/speaker/tedros-adhanom-ghebreyesus"
+    }
+   ],
+   "providers_attempted": [
+    "tavily"
+   ],
+   "query": "WHO Director-General took office date",
+   "replay": null
+  },
+  "world health organization director-general": {
+   "errors": [],
+   "fallback_used": false,
+   "hits": [
+    {
+     "provider": "tavily",
+     "query": "World Health Organization Director-General",
+     "snippet": "The director-general of the World Health Organization is the chief executive officer of the World Health Organization (WHO) and the principal advisor to the United Nations on matters pertaining to global health. The director general is elected by and answers to the World Health Assembly (WHA). The current director-general is Tedros Adhanom Ghebreyesus, who was appointed on 1 July 2017, and re-appointed on 24 May 2022. The director-general also leads the World Health Organization Secretariat\") [...] |  v  t\")  e  Directors-general of the World Health Organization |\n\n|  Chisholm  Gomes  Mahler  Nakajima  Brundtland  Lee1  Nordström2  Chan  Tedros |\n| 1 Died in office in 2006. 2 Acting director-general. |\n\nRetrieved from \"\"\n\nCategories:\n\n World Health Organization\n Public health\n United Nations specialized agencies posts\n\nHidden categories: [...] 1. ↑ \"WHO Governance\". WHO.\n2. ↑ \"World Health Assembly elects Dr Tedros Adhanom Ghebreyesus as new WHO Director-General\". WHO.\n3. ↑ \"Tedros re-elected to lead the World Health Organization\". UN News. 24 May 2022.\n4. ↑ Constitution of the World Health Organization Basic Documents, 45th edition, Supplement, October 2006 Archived 21 November 2006 at the Wayback Machine",
+     "title": "Director-General of the World Health Organization - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Director-General_of_the_World_Health_Organization"
+    },
+    {
+     "provider": "tavily",
+     "query": "World Health Organization Director-General",
+     "snippet": "Tedros Adhanom Ghebreyesus (Ge'ez: ቴዎድሮስ አድሓኖም ገብረኢየሱስ, sometimes spelled ቴድሮስ ኣድሓኖም ገብረየሱስ; born 3 March 1965) is an Ethiopian public health official, researcher, diplomat, and the director-general of the World Health Organization (WHO) since 2017. He is the first African to become WHO Director-General, receiving an endorsement for the role by the African Union. Tedros played a role in the response to the Ebola virus epidemic, the COVID-19 pandemic, and the 2022–2023 mpox outbreak. [...] Tedros was elected as Director-General of the World Health Organization by the World Health Assembly on 23 May 2017, becoming the first director-general who is not a medical doctor, with an overwhelming 133 votes out of 185. He became the first African to lead the WHO, as well as the first Director-General elected in a vote open to all Member States. He took office for a five-year term on 1 July 2017. [...] 4. ↑ Branswell, Helen (23 May 2017). \"Tedros Adhanom Ghebreyesus elected new head of WHO\". STAT. Archived from the original on 14 July 2019. Retrieved 7 July 2017.\n5. 1 2 3 \"Dr Tedros takes office as WHO Director-General\". World Health Organization. 1 July 2017. Archived from the original on 4 May 2020. Retrieved 7 April 2020.",
+     "title": "Tedros Adhanom Ghebreyesus - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tedros_Adhanom_Ghebreyesus"
+    },
+    {
+     "provider": "tavily",
+     "query": "World Health Organization Director-General",
+     "snippet": "# Tedros Adhanom Ghebreyesus\n\nHeadline: Director General at World Health Organization\nCurrent role: Director General\nSeniority: Director, General Management\nLocation: Geneva Metropolitan Area Switzerland\nExperience: 21 years 6 months\nLinkedIn:  · 826,597 followers\nDescription: I envision a world in which everyone can live healthy, productive lives, regardless of who they are or where they live. [...] ## Experience\n- Director General at World Health Organization (Jul 2017 to present)\n- Minister, Special Advisor to the Prime Minister at Government of Ethiopia (Nov 2016 to May 2017)\n- Minister of Foreign Affairs at Government of Ethiopia (Nov 2012 to Nov 2016)\n- Minister of Health at Government of Ethiopia (Oct 2005 to Nov 2012)\n- Chair of the Board at The Global Fund to Fight AIDS, Tuberculosis and Malaria (Jan 2009 to Jan 2011) [...] - Shared: Strong country leadership is essential to achieving #HealthForAll . That's why World Health Organization is building its new WHO...\n- Shared: #Ebola update, on the situation and challenges of the response in the #DRC ⬇️\n- Shared: Every parent wants to keep their children safe, and vaccines are among the most powerful tools for doing that, making deadly diseases...",
+     "title": "Tedros Adhanom Ghebreyesus – Director General at World ...",
+     "url": "https://ch.linkedin.com/in/tedros-adhanom-ghebreyesus"
+    },
+    {
+     "provider": "tavily",
+     "query": "World Health Organization Director-General",
+     "snippet": "### Profile\n\nDr Tedros Adhanom Ghebreyesus was elected WHO Director-General for a five-year term by WHO Member States at the Seventieth World Health Assembly in May 2017. In doing so, he was the first WHO Director-General elected from among multiple candidates by\nthe World Health Assembly, and was the first person from the WHO African Region to head the world’s leading public health agency. [...] Prior to his election as Director-General of WHO, Dr Tedros held many leadership positions in global health, including as Chair of the Global Fund to Fight AIDS, Tuberculosis, and Malaria, Chair of the Roll Back Malaria Partnership, and Co-chair of the\nPartnership for Maternal, Newborn and Child Health Board. [...] World Health Organization\nWorld Health Organization\nAfrica\nAmericas\nSouth-East Asia\nEurope\nEastern Mediterranean\nWestern Pacific\nHome\n\n## Section navigation\n\nBiography\n\n# Biography\n\nDr Tedros Adhanom Ghebreyesus\n\n## Dr Tedros: “Our vision is not health for some. It’s not health for most. It’s health for all: rich and poor, able and disabled, old and young, urban and rural, citizen and refugee. Everyone, everywhere.”\n\n### Profile",
+     "title": "WHO Director-General - Biography",
+     "url": "https://www.who.int/director-general/tedros-adhanom-ghebreyesus"
+    },
+    {
+     "provider": "tavily",
+     "query": "World Health Organization Director-General",
+     "snippet": "The current Director-General, Dr Tedros Adhanom Ghebreyesus, was nominated by the Executive Board at its 150th session in January 2022 and subsequently appointed following consideration by the Seventy-fifth World Health Assembly in May of that year. Dr Tedros began his second term on 16 August 2022. This term will conclude on 15 August 2027.\n\nA Director-General can only be re-appointed once. [...] ## Newsroom\n\nWorld Health Assembly re-elects Dr Tedros Adhanom Ghebreyesus to second term as WHO Director-General\n\nPresentation by Dr Tedros Adhanom Ghebreyesus as a candidate for the post of Director-General at the 150th session of the Executive Board\n\nWHO Director-General is thanking Member States for being re-elected for a second term.\n\n### LIVE: Election of the WHO Director-General at the Seventy-fifth World Health Assembly\n\nHome",
+     "title": "Election of the WHO Director-General",
+     "url": "https://www.who.int/about/governance/election-of-the-who-director-general"
+    }
+   ],
+   "providers_attempted": [
+    "tavily"
+   ],
+   "query": "World Health Organization Director-General",
+   "replay": null
+  }
+ }
+}

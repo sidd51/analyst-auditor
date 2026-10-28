@@ -17,12 +17,14 @@ from analyst_auditor.contracts.claims import (
 )
 from analyst_auditor.contracts.common import Contract, LLMOutput, Verdict
 from analyst_auditor.contracts.evidence import (
+    FetchResult,
     Passage,
     PlanDraft,
     PlannedQuery,
     Retrieval,
     SearchHit,
     SearchResponse,
+    SkippedUrl,
     Source,
 )
 from analyst_auditor.contracts.run import RunState
@@ -38,9 +40,9 @@ from analyst_auditor.contracts.spec import (
 __all__ = [
     "AnalystDraft", "AnswerLine", "AuditDraft", "AuditItemDraft", "AuditReport",
     "Claim", "ClaimAudit", "Contract", "DisputedLine", "DraftClaim",
-    "DraftUnanswered", "DroppedDraft", "EntityRef", "FinalAnswer", "LLMOutput",
+    "DraftUnanswered", "DroppedDraft", "EntityRef", "FetchResult", "FinalAnswer", "LLMOutput",
     "MissingLine", "PagePolicy", "Passage", "PlanDraft", "PlannedQuery",
     "QuestionSpec", "QuoteLockResult", "QuoteSpan", "RequiredField", "Retrieval",
-    "RunState", "SearchHit", "SearchResponse", "Selection", "Source", "SpecDraft",
+    "RunState", "SearchHit", "SearchResponse", "Selection", "SkippedUrl", "Source", "SpecDraft",
     "Verdict",
 ]

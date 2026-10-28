@@ -38,6 +38,9 @@ class SearchResponse(Contract):
     providers_attempted: list[Literal["tavily", "ddgs"]] = Field(default_factory=list)
     errors: list[str] = Field(default_factory=list)
     fallback_used: bool = False
+    # Set in replay mode. exact: this query was recorded. question_corpus:
+    # it wasn't, so these are all hits recorded for the question (ADR-009).
+    replay: Literal["exact", "question_corpus"] | None = None
 
 
 class Source(Contract):
@@ -56,6 +59,18 @@ class Source(Contract):
     fetched_at: datetime
     status_code: int | None = None
     error: str = ""
+
+
+class SkippedUrl(Contract):
+    url: str
+    reason: str
+
+
+class FetchResult(Contract):
+    """Sources in the order requested, plus every URL not fetched and why."""
+
+    sources: list[Source] = Field(default_factory=list)
+    skipped: list[SkippedUrl] = Field(default_factory=list)
 
 
 class Passage(Contract):

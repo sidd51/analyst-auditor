@@ -12,8 +12,8 @@ One short file per decision from [REBUILD_PLAN.md](../REBUILD_PLAN.md) §2. Stat
 | [ADR-006](ADR-006.md) | Orchestration framework | D6 | Accepted |
 | [ADR-007](ADR-007.md) | Cross-check: keep, change, or drop | D7 | Proposed |
 | [ADR-008](ADR-008.md) | How to rebuild: in place or a new repo | D8 | Accepted |
-| [ADR-009](ADR-009.md) | Reproducible evals: record/replay for the web | D9 | Proposed |
-| [ADR-010](ADR-010.md) | Prompt-injection defence design | D10 | Proposed |
+| [ADR-009](ADR-009.md) | Reproducible evals: record/replay for the web | D9 | Accepted |
+| [ADR-010](ADR-010.md) | Prompt-injection defence design | D10 | Proposed (layer 3 done) |
 | [ADR-011](ADR-011.md) | Model routing for the Auditor | D11 | Proposed |
 | [ADR-012](ADR-012.md) | MCP server shape | D12 | Proposed |
 | [ADR-013](ADR-013.md) | Hosted UI | D13 | Proposed |

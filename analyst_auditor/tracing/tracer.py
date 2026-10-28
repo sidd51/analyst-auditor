@@ -21,7 +21,7 @@ from pydantic import BaseModel, Field
 log = logging.getLogger(__name__)
 
 RecordKind = Literal[
-    "trace_start", "trace_end", "span_start", "span_end", "generation", "score"
+    "trace_start", "trace_end", "span_start", "span_end", "generation", "score", "event"
 ]
 
 
@@ -126,6 +126,14 @@ class Tracer:
                 "model": model, "input_tokens": input_tokens,
                 "output_tokens": output_tokens, "cost_usd": cost_usd, **attributes,
             },
+        ))
+
+    def event(self, name: str, **attributes: Any) -> None:
+        """A point-in-time fact inside the current span, e.g. a skipped URL."""
+        self._require_trace()
+        self._emit(TraceRecord(
+            kind="event", trace_id=self.trace_id, span_id=_new_id(),
+            parent_id=self._current.get(), name=name, attributes=attributes,
         ))
 
     def score(self, name: str, value: float | bool | str, *, comment: str = "") -> None:

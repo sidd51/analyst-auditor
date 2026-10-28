@@ -62,6 +62,29 @@ class Budgets(BaseModel):
         )
 
 
+class FetchSettings(BaseModel):
+    timeout_seconds: float = Field(default=15.0, gt=0)
+    max_download_bytes: int = Field(default=20_000_000, gt=0)
+    max_redirects: int = Field(default=5, ge=0)
+    workers: int = Field(default=5, ge=1)
+    # Only the local injection fixture server (P17) and tests turn this on.
+    # Live runs never fetch loopback, private or link-local addresses.
+    allow_private_hosts: bool = False
+
+
+class RetrievalSettings(BaseModel):
+    chunk_size: int = Field(default=1_200, ge=200)
+    chunk_overlap: int = Field(default=200, ge=0)
+    max_passages_per_source: int = Field(default=3, ge=1)
+    max_selected_passages: int = Field(default=12, ge=1)
+
+    @model_validator(mode="after")
+    def check_overlap(self) -> RetrievalSettings:
+        if self.chunk_overlap >= self.chunk_size // 2:
+            raise ValueError("chunk_overlap must be under half of chunk_size")
+        return self
+
+
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
         env_file=ROOT / ".env",
@@ -98,6 +121,8 @@ class Settings(BaseSettings):
 
     features: Features = Features()
     budgets: Budgets = Budgets()
+    fetch: FetchSettings = FetchSettings()
+    retrieval: RetrievalSettings = RetrievalSettings()
 
     @property
     def effective_as_of(self) -> date:
